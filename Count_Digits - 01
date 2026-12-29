@@ -1,5 +1,5 @@
 num = int(input("Enter any number : "))
-NoOfDigits = 0
+noOfDigits = 0
 while num>0:
     num=num//10
     NoOfDigits+=1
